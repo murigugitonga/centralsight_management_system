@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ahp-primary: #0f172a;
+  --color-ahp-accent: #0284c7;
+  --color-severity-critical: #dc2626;
+  --color-severity-high: #ea580c;
+  --color-severity-medium: #d97706;
+  --color-severity-low: #16a34a;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased selection:bg-sky-500 selection:text-white;
+  }
+}
